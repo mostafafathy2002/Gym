@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Go To Gym</title>
+    <link rel="stylesheet" href="gym.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abel&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="">Benefits</a></li>
+            <li><a href="">Plans</a></li>
+            <li><a href="">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <!-- Home -->
+    <div id="home" class="hero">
+        <div class="home-left">
+            <h1>GoTo Gym </h1>
+            <p>Train with</p>
+            <p>Confidence</p>
+            <p>At the Caseblance's favourite gym</p>
+            <div class="btn-hero">
+                <a href="#" class="btn-home b1">Equipment</a>
+                <a href="#" class="btn-home b2">Contact</a>
+            </div>
+        </div>
+        <div class="home-right">
+        </div>
+    </div>
+    
+    <!-- INFOS -->
+    <h2 class="section-title">Club Offering</h2>
+    <section class="info-section" id="infos">
+        <div class="info-card">
+            <div class="container-info-photo">
+                <img src="img/download (1).jpg" alt="">
+            </div>
+            <h2>Personal Training</h2>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsum qui explicabo repellat.</p>
+        </div> 
+        <div class="info-card">
+            <div class="container-info-photo">
+                <img src="img/download (2).jpg" alt="">
+            </div>
+            <h2>Yoga Sessions</h2>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsum qui explicabo repellat.</p>
+        </div>
+        <div class="info-card">
+            <div class="container-info-photo">
+                <img src="img/download.jpg" alt="">
+            </div>
+            <h2>Daily Check-in</h2>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsum qui explicabo repellat.</p>
+        </div>
+    </section>
+    
+    <!-- CHOICE -->
+    <section id="choice">
+        <div class="training-choice">
+            <h3>Group exercice</h3>
+            <p>Lorem ipsum dolor sit amet.</p>
+            <button class="btn-outline-choice">Become a member</button>
+        </div>
+        
+        <div class="training-choice">
+            <h3>Small-group training</h3>
+            <p>Lorem ipsum dolor sit amet.</p>
+            <button class="btn-outline-choice">Become a member</button>
+        </div>
+    </section>
+    
+    <!-- EQUIPMENT -->
+    <h2 class="section-title">Equipment</h2>
+    <section id="eqquipment">
+        <button type="button" data-index="1" class="btn-modal"></button>
+        <button type="button" data-index="2" class="btn-modal"></button>
+        <button type="button" data-index="3" class="btn-modal"></button>
+        <button type="button" data-index="4" class="btn-modal"></button>
+        <button type="button" data-index="5" class="btn-modal"></button>
+        <button type="button" data-index="6" class="btn-modal"></button>
+        <button type="button" data-index="7" class="btn-modal"></button>
+        <button type="button" data-index="8" class="btn-modal"></button>
+        <button type="button" data-index="9" class="btn-modal"></button>
+    </section>
+    
+    <div class="bloc-modal">
+        <div class="bloc-img">
+            <img src="img/image1.jpg" alt="Image 1">
+            <button class="close">X</button>
+        </div>
+    </div>
+    
+    <script src="main.js">
+    // const btn = document.querySelectorAll('.btn-modal');
+    //     const modal = document.querySelectorAll('.bloc-modal');
+    //     const close = document.querySelectorAll('.close');
+    //     const index =  document.querySelectorAll('.bloc-modal img');
+        
+    //     btns.forEach(btn => {
+    //       btn.addEventListener ('click', (e)  =>{
+    //         index.src = `img/image-${e.target.getAttribute('data-index')}.jpg`;
+    //         modal.classList.add('active-model');
+    //       })
+    //     })
+        
+    //     close.addEventListener('click', () => {
+    //       modal.classList.remove('active-model');
+    //     })
+        </script>
+    
+</body>
+</html>
