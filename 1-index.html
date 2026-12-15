@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoTo Gym | Strength coaching, programmes and a training library</title>
+  <meta name="description" content="A strength-first gym in Giza: coached programmes for fat loss and muscle building, an exercise library with video demos, and a floor built for lifting.">
+  <meta name="theme-color" content="#0b0b0d">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="gym.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-top">
+      <a class="brand" href="#top" aria-label="GoTo Gym home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">GoTo Gym</span>
+      </a>
+      <a class="btn btn-solid btn-small header-cta" href="#visit">Book a tour</a>
+    </div>
+    <nav class="site-nav" aria-label="Sections">
+      <ul>
+        <li><a href="#offerings">Coaching</a></li>
+        <li><a href="#programmes">Programmes</a></li>
+        <li><a href="#training">Training</a></li>
+        <li><a href="#equipment">Equipment</a></li>
+        <li><a href="#memberships">Memberships</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">Giza, Cairo · strength and conditioning</p>
+        <h1>Train with intent.</h1>
+        <p class="lede">
+          A strength-first gym for people who want a plan, not a queue for the treadmill.
+          Coached programmes, a floor built for lifting, and every exercise demonstrated
+          on video so you know what you are doing before you load the bar.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#programmes">See the programmes</a>
+          <a class="btn btn-ghost" href="#training">Pick a muscle group</a>
+        </div>
+        <dl class="hero-stats">
+          <div>
+            <dt>Programmes</dt>
+            <dd>2 coached tracks</dd>
+          </div>
+          <div>
+            <dt>Exercise library</dt>
+            <dd>18 demos, 6 groups</dd>
+          </div>
+          <div>
+            <dt>Floor</dt>
+            <dd>6 racks, 4 benches</dd>
+          </div>
+        </dl>
+      </div>
+      <div class="hero-media">
+        <img src="img/hero-coach.webp" width="1000" height="1400" alt="A member loading a barbell on the gym floor" fetchpriority="high">
+      </div>
+    </section>
+
+    <div class="strip" aria-hidden="true">
+      <span>Strength floor</span>
+      <span>Free weights</span>
+      <span>Cable stations</span>
+      <span>Conditioning</span>
+      <span>Mobility studio</span>
+    </div>
+
+    <section class="section section-paper" id="offerings">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">01 / How we coach</p>
+          <h2>Three ways to train here</h2>
+          <p class="section-lede">
+            Everything starts with an assessment, so the first week is spent on your technique
+            instead of guessing. Pick the room that fits how you like to work.
+          </p>
+        </header>
+
+        <div class="cards-three">
+          <article class="offer-card">
+            <img src="img/offering-personal.webp" width="900" height="700" alt="A member pulling a cable stack with a coach nearby" loading="lazy">
+            <h3>Personal coaching</h3>
+            <p>One coach, one plan. Sessions are built around your lifts, your schedule and any old injuries that need working around.</p>
+            <p class="card-meta">1 to 3 sessions a week · reassessed every 6 weeks</p>
+          </article>
+          <article class="offer-card">
+            <img src="img/offering-classes.webp" width="900" height="700" alt="A small group class working through a lunge sequence in a studio" loading="lazy">
+            <h3>Small-group classes</h3>
+            <p>Six people, one coach, one focus per session: strength, conditioning or mobility. You get corrected, not just counted in.</p>
+            <p class="card-meta">45 minutes · 6 people maximum</p>
+          </article>
+          <article class="offer-card">
+            <img src="img/offering-recovery.webp" width="900" height="700" alt="A member stretching on a mat in the mobility studio" loading="lazy">
+            <h3>Recovery studio</h3>
+            <p>Mobility work, guided stretching and soft-tissue tools, plus a quiet room for the days when training should be light.</p>
+            <p class="card-meta">Open to all members · 20 minute slots</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-ink" id="programmes">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">02 / Programmes</p>
+          <h2>Two tracks, twelve and sixteen weeks</h2>
+          <p class="section-lede">
+            Both programmes run on the same exercise library below. Open a track and it takes you
+            straight to the lifts it uses, with sets, reps and a video for each one.
+          </p>
+        </header>
+
+        <div class="programme-grid">
+          <article class="programme-card">
+            <div class="programme-top">
+              <p class="programme-tag">Fat loss</p>
+              <h3>Lean without losing the bar</h3>
+              <p class="programme-spec">12 weeks · 3 to 4 sessions a week · 45 to 60 minutes</p>
+            </div>
+            <ul class="programme-list">
+              <li>Two full-body strength circuits a week, so the muscle you have stays where it is.</li>
+              <li>Two conditioning days: intervals on the rower or bike, never stacked on a leg day.</li>
+              <li>Weekly check-in on weight trend, steps and sleep. No crash diets, no food weighing.</li>
+              <li>Deload in week 7, retest in week 12.</li>
+            </ul>
+            <button class="btn btn-solid" type="button" data-programme="fat-loss" data-start="legs" data-muscles="legs,back,abs">
+              Open the fat-loss exercises
+            </button>
+          </article>
+
+          <article class="programme-card programme-card-accent">
+            <div class="programme-top">
+              <p class="programme-tag">Muscle building</p>
+              <h3>Add size you can hold on to</h3>
+              <p class="programme-spec">16 weeks · 4 to 5 sessions a week · 60 to 75 minutes</p>
+            </div>
+            <ul class="programme-list">
+              <li>Push, pull, legs split with one top set and two back-off sets per main lift.</li>
+              <li>Progressive overload logged for every working set, so the plan moves when you do.</li>
+              <li>Accessory work for shoulders, arms and abs at the end of each session.</li>
+              <li>Deloads in weeks 6 and 12, retest in week 16.</li>
+            </ul>
+            <button class="btn btn-solid" type="button" data-programme="muscle" data-start="chest" data-muscles="chest,back,arms">
+              Open the muscle-building exercises
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-ink section-training" id="training">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">03 / Exercise library</p>
+          <h2>Pick a muscle group</h2>
+          <p class="section-lede">
+            Tap a group and you get three exercises with the sets, the reps and a form cue,
+            plus a video from a coach who explains it properly.
+          </p>
+        </header>
+
+        <div class="muscle-picker" role="tablist" aria-label="Muscle groups">
+          <button type="button" role="tab" id="tab-arms" aria-controls="exercise-panel" aria-selected="false" tabindex="-1" data-muscle="arms">Arms</button>
+          <button type="button" role="tab" id="tab-shoulders" aria-controls="exercise-panel" aria-selected="false" tabindex="-1" data-muscle="shoulders">Shoulders</button>
+          <button type="button" role="tab" id="tab-legs" aria-controls="exercise-panel" aria-selected="true" tabindex="0" data-muscle="legs">Legs</button>
+          <button type="button" role="tab" id="tab-chest" aria-controls="exercise-panel" aria-selected="false" tabindex="-1" data-muscle="chest">Chest</button>
+          <button type="button" role="tab" id="tab-back" aria-controls="exercise-panel" aria-selected="false" tabindex="-1" data-muscle="back">Back</button>
+          <button type="button" role="tab" id="tab-abs" aria-controls="exercise-panel" aria-selected="false" tabindex="-1" data-muscle="abs">Abs</button>
+        </div>
+
+        <p class="picker-note" id="picker-note" hidden></p>
+
+        <div class="exercise-panel" id="exercise-panel" role="tabpanel" aria-labelledby="tab-legs" tabindex="0">
+          <!-- Exercise cards are rendered by main.js -->
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-paper" id="equipment">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">04 / Equipment</p>
+          <h2>What is on the floor</h2>
+          <p class="section-lede">Nine stations, kept in order and checked every morning. Tap any tile for the details.</p>
+        </header>
+
+        <ul class="equipment-grid">
+          <li>
+            <button type="button" class="equipment-tile" data-title="Power racks" data-img="img/eq-racks.webp" data-specs="6 stations · 20 to 400 kg" data-desc="Six racks with adjustable J-cups, safeties set at the right height and a platform you can drop a bar on. Squat, press and pull in the same place.">
+              <img src="img/eq-racks.webp" width="1000" height="750" alt="A member squatting inside a power rack" loading="lazy">
+              <span class="tile-label">Power racks</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="equipment-tile" data-title="Dumbbells" data-img="img/eq-dumbbells.webp" data-specs="2 to 60 kg · 2 kg jumps" data-desc="Fixed dumbbells racked in order, so you are not hunting for a pair mid-set. Small jumps at the top end for pressing and lateral raises.">
+              <img src="img/eq-dumbbells.webp" width="1000" height="750" alt="A rack of dumbbells" loading="lazy">
+              <span class="tile-label">Dumbbells</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="equipment-tile" data-title="Kettlebells" data-img="img/eq-kettlebells.webp" data-specs="4 to 48 kg" data-desc="Cast and competition bells for swings, carries, cleans and conditioning circuits. Chalk allowed, dropped bells not.">
+              <img src="img/eq-kettlebells.webp" width="1000" height="750" alt="Kettlebells lined up on the floor" loading="lazy">
+              <span class="tile-label">Kettlebells</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="equipment-tile" data-title="Cable stations" data-img="img/eq-cables.webp" data-specs="3 dual pulleys · 1 lat tower" data-desc="Dual adjustable pulleys for rows, flyes and face pulls, plus a lat pulldown with a full stack. This is where most of the accessory work happens.">
+              <img src="img/eq-cables.webp" width="1000" height="750" alt="Cable machines and pulleys in the gym" loading="lazy">
+              <span class="tile-label">Cable stations</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="equipment-tile" data-title="Cardio deck" data-img="img/eq-cardio.webp" data-specs="8 treadmills · 4 bikes" data-desc="Treadmills and bikes for warm-ups, intervals and easy zone 2 work. Timed 20 minute slots at peak hours so nobody is standing around waiting.">
+              <img src="img/eq-cardio.webp" width="1000" height="750" alt="A row of treadmills in the cardio area" loading="lazy">
+              <span class="tile-label">Cardio deck</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="equipment-tile" data-title="Bench press stations" data-img="img/eq-bench.webp" data-specs="4 benches · 1 competition bench" data-desc="Flat and adjustable benches with spotter stands and bumper plates. The competition bench has a calibrated bar and a hand-off if you ask.">
+              <img src="img/eq-bench.webp" width="1000" height="750" alt="A member pressing a barbell on a bench" loading="lazy">
+              <span class="tile-label">Bench press stations</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="equipment-tile" data-title="Leg press" data-img="img/eq-legpress.webp" data-specs="45 degree sled · up to 400 kg" data-desc="A 45 degree sled with a wide platform, so you can shift the load between quads, glutes and hamstrings by changing your foot position.">
+              <img src="img/eq-legpress.webp" width="1000" height="750" alt="A member using the leg press" loading="lazy">
+              <span class="tile-label">Leg press</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="equipment-tile" data-title="Rowing ergs" data-img="img/eq-rowing.webp" data-specs="4 ergs" data-desc="Four rowers for intervals, conditioning circuits and warm-ups. Technique session runs every Saturday morning if you have never used one.">
+              <img src="img/eq-rowing.webp" width="1000" height="750" alt="A member rowing on an indoor rower" loading="lazy">
+              <span class="tile-label">Rowing ergs</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="equipment-tile" data-title="Weight plates" data-img="img/eq-plates.webp" data-specs="1.25 to 25 kg · calibrated and bumper" data-desc="Calibrated steel for the platforms, bumper plates for anything that gets dropped, and fractional plates for the weeks when a 2.5 kg jump is too much.">
+              <img src="img/eq-plates.webp" width="1000" height="750" alt="A stack of weight plates" loading="lazy">
+              <span class="tile-label">Weight plates</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-ink" id="memberships">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">05 / Memberships</p>
+          <h2>Simple monthly plans</h2>
+          <p class="section-lede">No joining fee, no annual contract. Pause for a month if you travel, then pick up where you left off.</p>
+        </header>
+
+        <div class="plan-grid">
+          <article class="plan">
+            <h3>Floor pass</h3>
+            <p class="plan-price"><span>EGP 950</span> / month</p>
+            <ul>
+              <li>Full gym floor, 6am to 11pm</li>
+              <li>Locker and towel service</li>
+              <li>One intro session with a coach</li>
+              <li>Exercise library and programmes</li>
+            </ul>
+            <a class="btn btn-ghost" href="#visit">Start with a tour</a>
+          </article>
+
+          <article class="plan plan-featured">
+            <p class="plan-flag">Most members pick this</p>
+            <h3>Coaching</h3>
+            <p class="plan-price"><span>EGP 1,850</span> / month</p>
+            <ul>
+              <li>Everything in Floor pass</li>
+              <li>Four personal sessions a month</li>
+              <li>Written programme, updated every 6 weeks</li>
+              <li>Nutrition basics and a check-in call</li>
+            </ul>
+            <a class="btn btn-solid" href="#visit">Book a tour</a>
+          </article>
+
+          <article class="plan">
+            <h3>Team</h3>
+            <p class="plan-price"><span>EGP 2,900</span> / month</p>
+            <ul>
+              <li>Everything in Coaching</li>
+              <li>Eight small-group sessions a month</li>
+              <li>Monthly strength testing</li>
+              <li>Recovery studio access</li>
+            </ul>
+            <a class="btn btn-ghost" href="#visit">Start with a tour</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-paper" id="visit">
+      <div class="wrap visit-grid">
+        <div>
+          <header class="section-head section-head-left">
+            <p class="kicker">06 / Visit</p>
+            <h2>Come and look around</h2>
+            <p class="section-lede">Tours run every day and take about twenty minutes. Bring training shoes, we will take you through the floor and answer the boring questions about contracts.</p>
+          </header>
+
+          <table class="hours">
+            <caption>Opening hours</caption>
+            <tbody>
+              <tr><th scope="row">Sunday to Thursday</th><td>6:00 to 23:00</td></tr>
+              <tr><th scope="row">Friday</th><td>10:00 to 20:00</td></tr>
+              <tr><th scope="row">Saturday</th><td>8:00 to 22:00</td></tr>
+            </tbody>
+          </table>
+          <p class="hours-note">Coaches are on the floor 7:00 to 21:00 on weekdays.</p>
+        </div>
+
+        <form class="tour-form" id="tour-form" novalidate>
+          <h3>Request a tour</h3>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="goal">What are you training for?</label>
+            <select id="goal" name="goal">
+              <option>Fat loss</option>
+              <option>Muscle building</option>
+              <option>Strength</option>
+              <option>Returning after a break</option>
+            </select>
+          </div>
+          <button class="btn btn-solid btn-full" type="submit">Request a tour</button>
+          <p class="form-status" id="form-status" role="status"></p>
+          <p class="form-note">This is a demo build, so the form does not send anything. In a live club it would go to the front desk inbox.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-brand">GoTo Gym</p>
+        <p class="footer-line">Strength coaching, Giza, Cairo.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="#programmes">Programmes</a></li>
+          <li><a href="#training">Training</a></li>
+          <li><a href="#equipment">Equipment</a></li>
+          <li><a href="#memberships">Memberships</a></li>
+          <li><a href="#visit">Visit</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="wrap footer-credits">
+      <p>Photos from <a href="https://www.pexels.com/license/" rel="noopener">Pexels</a>, free to use under the Pexels license. Exercise videos embedded from YouTube, credited on each card.</p>
+      <p>Front-end build by Mostafa Fathy.</p>
+    </div>
+  </footer>
+
+  <dialog class="equipment-dialog" id="equipment-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-body">
+      <button class="dialog-close" type="button" aria-label="Close details">
+        <span aria-hidden="true">×</span>
+      </button>
+      <img id="dialog-image" src="img/eq-racks.webp" width="1000" height="750" alt="">
+      <div class="dialog-copy">
+        <h2 id="dialog-title">Power racks</h2>
+        <p class="dialog-specs" id="dialog-specs"></p>
+        <p id="dialog-desc"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="main.js"></script>
+</body>
+</html>
